@@ -15,8 +15,20 @@ ha nincs bejelentekezve a felhasználó akkor oda irányitja
 
 Talán új források fül.
 
-Minden más jó lesz!
+login regisztráció:
+-Ürlapok
+-hozzákapcsolni az adatbázishoz
 
-login regisztráció befejezése
+future plans:
+Jövőbeli tervek amiket még nem valósitottunk meg
+
+bugfixes:
+miket javitottunk eddig sorban
+
+About US:
+Pár sor rólunk
+utána képek rólunk + neveinkkel stb.
+
+
 
 
